@@ -1,0 +1,36 @@
+##[pylyzer] failed c:\testing\qr_gen_with_gui\qr_gen.py 1754150293 8706
+
+.___v_desugar_1: Never
+.Image: Never
+.ImageDraw: Never
+.ImageFont: Never
+.glob: Never
+
+.os: Never
+
+.time: Never
+
+.___v_desugar_2: Never
+.sub: Never
+.qrcode: Never
+
+.___v_desugar_3: Never
+.Workbook: Never
+.___v_desugar_4: Never
+.load_workbook: Never
+.Batch_Code: Never
+.NAV_Code: Never
+.Desc: Never
+.Weight: Never
+.UOM: Never
+.Expiry_Date: Never
+.Cert: Never
+.String_QrCode: Never
+.temp: global::List!(Never, 0)
+.Next_Column_Pos: (each_coordinate: global::Iterable(Structural({.isdigit = (self: Obj) -> Bool})), file_path: Obj, count: Obj := Obj, sheet_name: Obj := Obj) -> Never
+.Delete_All_Pic: (directory: Structural({.__add__ = (self: Never, Obj) -> Never and (self: Never, Obj) -> Structural({.__add__ = (self: Never, Obj) -> Never})})) -> NoneType
+.Find_File: (filename: Obj := Obj, ImageLoc: Obj := Obj) -> Bool
+.Read_From_Excel: (file_path: Obj, sheet_name: Obj) -> NoneType
+.Generate_QR_Code: Never
+.Merge_Txt_With_QR_Code_And_Output: (font_file_path: Obj, directory: Structural({.__add__ = (self: Never, Obj) -> Never})) -> NoneType
+.execute: |R :> {".Image"}, R :> {".Image."}, O <: Structural({.__add__ = (self: Never, R) -> O}), Type_5165 <: Structural({.__add__ = (self: Never, R) -> O and (self: Never, R) -> O and (self: Never, R) -> O}), R :> {"*.PNG"}, O: Type|(file_path: Obj, font_file_path: Obj, directory: Type_5165, sheet_name: Obj) -> NoneType

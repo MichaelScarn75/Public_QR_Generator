@@ -1,0 +1,50 @@
+##[pylyzer] failed c:\testing\qr_gen_with_gui\qr_gen_tool.py 1754148938 4514
+
+.DUMMY: Never
+.___v_desugar_1: Never
+.ttk: Never
+.___v_desugar_2: Never
+.ImageTk: Never
+.Image: Never
+.___v_desugar_3: Never
+.filedialog: Never
+.QR_gen: Never
+
+.os: Never
+
+.root: Never
+
+
+.file_path: {""}
+.font_file_path: Never
+.font_file_path: Str
+.ImageDir: Never
+.sheetnames: global::List!({""}, 1)
+.index: {0}
+.Find_File: () -> Never
+.Generate_QRCode: () -> NoneType
+.printfile: () -> {0}
+
+
+
+
+.select_file_img: Never
+.select_file_lbl: Never
+
+.select_file_button: Never
+
+.Load_excel_img: Never
+.Load_excel_lbl: Never
+
+.Load_excel_button: Never
+
+.generate_button_img: Never
+.generate_button_lbl: Never
+
+.generate_button: Never
+
+.Status_text: Never
+
+
+
+
